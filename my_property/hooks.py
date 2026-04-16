@@ -1,7 +1,7 @@
 app_name = "my_property"
-app_title = "My Property"
+app_title = "My property"
 app_publisher = "Promise Christopher"
-app_description = "Keep record of properties"
+app_description = "Track properties"
 app_email = "christoppromisedev@gmail.com"
 app_license = "mit"
 
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "my_property",
 # 		"logo": "/assets/my_property/logo.png",
-# 		"title": "My Property",
+# 		"title": "My property",
 # 		"route": "/my_property",
 # 		"has_permission": "my_property.api.permission.has_app_permission"
 # 	}

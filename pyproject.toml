@@ -3,7 +3,7 @@ name = "my_property"
 authors = [
     { name = "Promise Christopher", email = "christoppromisedev@gmail.com"}
 ]
-description = "Keep record of properties"
+description = "Track properties"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

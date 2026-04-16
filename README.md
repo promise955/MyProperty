@@ -1,6 +1,6 @@
-### My Property
+### My property
 
-Keep record of properties
+Track properties
 
 ### Installation
 
