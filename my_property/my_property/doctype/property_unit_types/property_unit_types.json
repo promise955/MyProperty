@@ -1,0 +1,68 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-04-16 17:40:53.908195",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "unit_name",
+  "unit_count",
+  "unit_floor",
+  "status",
+  "units_numbers_room_numberoffice_number"
+ ],
+ "fields": [
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "unit_name",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Unit Name",
+   "options": "1 Bedroom\n2 Bedroom\n3 Bedroom\nOffice\nShop\nSelf-Contain"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "unit_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Unit Count",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "unit_floor",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Unit Floor",
+   "options": "Ground Floor\nFirst Floor\nSecond Floor\nThird\nFourth\nFifth"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Vacant\nOccupied\nMaintenance\nAbandoned"
+  },
+  {
+   "fieldname": "units_numbers_room_numberoffice_number",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Units Numbers (Room number/Office number)"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-17 13:35:34.927283",
+ "modified_by": "Administrator",
+ "module": "My property",
+ "name": "Property Unit Types",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

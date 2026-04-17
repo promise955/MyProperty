@@ -1,0 +1,188 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:property_name",
+ "creation": "2026-04-16 11:42:17.143661",
+ "doctype": "DocType",
+ "document_type": "Document",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_2_tab",
+  "property_name",
+  "property_code",
+  "description",
+  "status",
+  "column_break_dftb",
+  "image",
+  "view_image",
+  "section_break_vvim",
+  "landlord",
+  "property_manager",
+  "address",
+  "property_type",
+  "country",
+  "state",
+  "city",
+  "ownership_type",
+  "purchase_date",
+  "purchase_value",
+  "current_market_value",
+  "total_area_sqmsqft",
+  "property_units",
+  "property_category"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_2_tab",
+   "fieldtype": "Tab Break",
+   "label": "Tab 2"
+  },
+  {
+   "fieldname": "property_name",
+   "fieldtype": "Data",
+   "label": "Property Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "property_code",
+   "fieldtype": "Data",
+   "label": "Property Code"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Available\nOccupied\nSold"
+  },
+  {
+   "fieldname": "column_break_dftb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Attach Image",
+   "label": "Attach Image"
+  },
+  {
+   "fieldname": "view_image",
+   "fieldtype": "HTML",
+   "label": "Image"
+  },
+  {
+   "fieldname": "section_break_vvim",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "landlord",
+   "fieldtype": "Link",
+   "label": "Landlord",
+   "options": "LandLord"
+  },
+  {
+   "fieldname": "property_manager",
+   "fieldtype": "Link",
+   "label": "Property Manager",
+   "options": "Property Managers"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Link",
+   "label": "Property Type",
+   "options": "Property Type"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Data",
+   "label": "Country"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "label": "State"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "ownership_type",
+   "fieldtype": "Link",
+   "label": "Ownership Type",
+   "options": "Property Ownership Type"
+  },
+  {
+   "fieldname": "purchase_date",
+   "fieldtype": "Date",
+   "label": "Purchase Date"
+  },
+  {
+   "fieldname": "purchase_value",
+   "fieldtype": "Int",
+   "label": "Purchase Value"
+  },
+  {
+   "fieldname": "current_market_value",
+   "fieldtype": "Int",
+   "label": "Current Market Value"
+  },
+  {
+   "fieldname": "total_area_sqmsqft",
+   "fieldtype": "Data",
+   "label": "Total Area (sqm/sqft)"
+  },
+  {
+   "fieldname": "property_units",
+   "fieldtype": "Table",
+   "label": "Property Units",
+   "options": "Property Unit Types"
+  },
+  {
+   "fieldname": "property_category",
+   "fieldtype": "Select",
+   "label": "Property Category",
+   "options": "Apartment\nDuplex\nOffice"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-17 13:27:06.580671",
+ "modified_by": "Administrator",
+ "module": "My property",
+ "name": "Property",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

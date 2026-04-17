@@ -1,0 +1,188 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "Rent-.########",
+ "creation": "2026-04-17 11:03:23.125964",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_xl2m",
+  "tenant",
+  "rental_agreement",
+  "rent_start_date",
+  "rent_end_date",
+  "rent_amount",
+  "rent_frequency",
+  "payment_category",
+  "next_payment_due_date",
+  "payment_status",
+  "column_break_bfbv",
+  "property",
+  "property_unit",
+  "payment_reciept",
+  "payment_date",
+  "property_manager",
+  "outstanding_balance",
+  "paid_amount",
+  "amended_from",
+  "mode_of_payment"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_xl2m",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "tenant",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Tenant",
+   "options": "Tenant",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rent_start_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Rent Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rent_end_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Rent End Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rent_amount",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Rent Amount",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "rent_frequency",
+   "fieldtype": "Select",
+   "label": "Rent Frequency",
+   "options": "Daily\nMonthly\nQuarterly\nYearly\nOthers",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_bfbv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property"
+  },
+  {
+   "fieldname": "property_unit",
+   "fieldtype": "Table",
+   "label": "Property Unit",
+   "options": "Property Unit Types"
+  },
+  {
+   "fieldname": "payment_reciept",
+   "fieldtype": "Attach",
+   "label": "Payment Reciept"
+  },
+  {
+   "fieldname": "property_manager",
+   "fieldtype": "Link",
+   "label": "Property manager",
+   "options": "Property Managers"
+  },
+  {
+   "fieldname": "outstanding_balance",
+   "fieldtype": "Int",
+   "label": "Outstanding balance"
+  },
+  {
+   "fieldname": "paid_amount",
+   "fieldtype": "Int",
+   "label": "Paid Amount"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Rent Payment",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "payment_category",
+   "fieldtype": "Select",
+   "label": "Payment Category",
+   "options": "Advance Payment\nRent Payment\nSecurity Deposit Payment\nInstallment Payment"
+  },
+  {
+   "fieldname": "next_payment_due_date",
+   "fieldtype": "Date",
+   "label": "Next Payment Due Date"
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "\nPaid\nUnPaid"
+  },
+  {
+   "fieldname": "payment_date",
+   "fieldtype": "Date",
+   "label": "Payment Date"
+  },
+  {
+   "fieldname": "mode_of_payment",
+   "fieldtype": "Data",
+   "label": "Mode of Payment"
+  },
+  {
+   "fieldname": "rental_agreement",
+   "fieldtype": "Link",
+   "label": "Rental Agreement",
+   "options": "Rental Agreement"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-04-17 14:25:33.403075",
+ "modified_by": "Administrator",
+ "module": "My property",
+ "name": "Rent Payment",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "tenant",
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

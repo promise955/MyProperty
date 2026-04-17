@@ -1,0 +1,132 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "Tenant-.#######",
+ "creation": "2026-04-16 17:41:53.720278",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_s86u",
+  "surname",
+  "firstname",
+  "othernames",
+  "title",
+  "security_deposit",
+  "amended_from",
+  "start_date",
+  "column_break_wrnw",
+  "occupancy",
+  "tenant_image",
+  "email",
+  "rent_due",
+  "rent_agreement"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_s86u",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "surname",
+   "fieldtype": "Data",
+   "label": "Surname"
+  },
+  {
+   "fieldname": "firstname",
+   "fieldtype": "Data",
+   "label": "Firstname"
+  },
+  {
+   "fieldname": "othernames",
+   "fieldtype": "Data",
+   "label": "OtherNames"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title"
+  },
+  {
+   "fieldname": "security_deposit",
+   "fieldtype": "Int",
+   "label": "Security Deposit"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Tenant",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date"
+  },
+  {
+   "fieldname": "column_break_wrnw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "occupancy",
+   "fieldtype": "Int",
+   "label": "Occupancy(Total Occupant)"
+  },
+  {
+   "fieldname": "tenant_image",
+   "fieldtype": "Attach Image",
+   "label": "Tenant Image"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "default": "0",
+   "fieldname": "rent_due",
+   "fieldtype": "Check",
+   "label": "Rent Due",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rent_agreement",
+   "fieldtype": "Link",
+   "label": "Rent Agreement",
+   "options": "Rental Agreement"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-04-17 13:42:22.397680",
+ "modified_by": "Administrator",
+ "module": "My property",
+ "name": "Tenant",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

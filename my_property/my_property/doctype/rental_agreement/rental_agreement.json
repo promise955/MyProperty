@@ -1,0 +1,165 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "Rental-Agreement-.#####",
+ "creation": "2026-04-17 12:17:06.430090",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_jrij",
+  "tenant",
+  "rent_amount",
+  "rent_frequancy",
+  "rent_start_date",
+  "rent_end_date",
+  "electricity",
+  "internet",
+  "security",
+  "waste_management",
+  "column_break_ttnj",
+  "property",
+  "property_manager",
+  "payment_receipt",
+  "tenant_signature",
+  "company_signature",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_jrij",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "tenant",
+   "fieldtype": "Link",
+   "label": "Tenant",
+   "options": "Tenant"
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property"
+  },
+  {
+   "fieldname": "rent_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Rent Amount",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "rent_frequancy",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Rent Frequancy",
+   "options": "Daily\nMonthly\nQuarterly\nYearly\nOthers",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rent_start_date",
+   "fieldtype": "Date",
+   "label": "Rent Start Date"
+  },
+  {
+   "fieldname": "rent_end_date",
+   "fieldtype": "Date",
+   "label": "Rent End Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "electricity",
+   "fieldtype": "Check",
+   "label": "Electricity"
+  },
+  {
+   "default": "0",
+   "fieldname": "internet",
+   "fieldtype": "Check",
+   "label": "Internet"
+  },
+  {
+   "default": "0",
+   "fieldname": "security",
+   "fieldtype": "Check",
+   "label": "Security"
+  },
+  {
+   "default": "0",
+   "fieldname": "waste_management",
+   "fieldtype": "Check",
+   "label": "Waste Management"
+  },
+  {
+   "fieldname": "payment_receipt",
+   "fieldtype": "Attach",
+   "label": "Invoice"
+  },
+  {
+   "fieldname": "property_manager",
+   "fieldtype": "Link",
+   "label": "Property Manager",
+   "options": "Property Managers"
+  },
+  {
+   "fieldname": "column_break_ttnj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tenant_signature",
+   "fieldtype": "Signature",
+   "label": "Tenant Signature"
+  },
+  {
+   "fieldname": "company_signature",
+   "fieldtype": "Signature",
+   "label": "Company Signature"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Rental Agreement",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-04-17 13:52:41.657134",
+ "modified_by": "Administrator",
+ "module": "My property",
+ "name": "Rental Agreement",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "tenant",
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}
